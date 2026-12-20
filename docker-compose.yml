@@ -1,0 +1,6 @@
+services:
+  edge-rbac-wasm:
+    build: .
+    container_name: edge-rbac-wasm-dev
+    volumes:
+      - .:/app
