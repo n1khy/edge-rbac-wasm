@@ -38,7 +38,7 @@
     "NOTICE"
   ],
   "dependencies": {
-    "jose": "^6.2.14"
+    "jose": "^6.3.1"
   },
   "engines": {
     "node": ">=20"
